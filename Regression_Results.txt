@@ -1,0 +1,52 @@
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:             INR_Change   R-squared:                       0.022
+Model:                            OLS   Adj. R-squared:                  0.014
+Method:                 Least Squares   F-statistic:                    0.7800
+Date:                Sat, 28 Nov 2026   Prob (F-statistic):              0.379
+Time:                        15:33:10   Log-Likelihood:                -202.72
+No. Observations:                 131   AIC:                             409.4
+Df Residuals:                     129   BIC:                             415.2
+Df Model:                           1                                         
+Covariance Type:                  HAC                                         
+===============================================================================
+                  coef    std err          z      P>|z|      [0.025      0.975]
+-------------------------------------------------------------------------------
+const           0.3162      0.111      2.854      0.004       0.099       0.533
+Rate_Change    -0.9458      1.071     -0.883      0.377      -3.045       1.153
+==============================================================================
+Omnibus:                        5.112   Durbin-Watson:                   1.735
+Prob(Omnibus):                  0.078   Jarque-Bera (JB):                4.737
+Skew:                           0.357   Prob(JB):                       0.0936
+Kurtosis:                       3.599   Cond. No.                         5.61
+==============================================================================
+
+Notes:
+[1] Standard Errors are heteroscedasticity and autocorrelation robust (HAC) using 3 lags and without small sample correction
+
+Lagged Model
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:             INR_Change   R-squared:                       0.001
+Model:                            OLS   Adj. R-squared:                 -0.007
+Method:                 Least Squares   F-statistic:                   0.08020
+Date:                Sat, 28 Nov 2026   Prob (F-statistic):              0.777
+Time:                        15:33:10   Log-Likelihood:                -202.95
+No. Observations:                 130   AIC:                             409.9
+Df Residuals:                     128   BIC:                             415.6
+Df Model:                           1                                         
+Covariance Type:                  HAC                                         
+======================================================================================
+                         coef    std err          z      P>|z|      [0.025      0.975]
+--------------------------------------------------------------------------------------
+const                  0.2983      0.107      2.778      0.005       0.088       0.509
+Lagged_Rate_Change    -0.1452      0.513     -0.283      0.777      -1.150       0.859
+==============================================================================
+Omnibus:                        9.630   Durbin-Watson:                   1.774
+Prob(Omnibus):                  0.008   Jarque-Bera (JB):               11.178
+Skew:                           0.480   Prob(JB):                      0.00374
+Kurtosis:                       4.068   Cond. No.                         5.62
+==============================================================================
+
+Notes:
+[1] Standard Errors are heteroscedasticity and autocorrelation robust (HAC) using 3 lags and without small sample correction
