@@ -21,4 +21,4 @@ Neither coefficient is statistically significant at conventional levels. These e
 - [Indian rupees per US dollar](https://fred.stlouisfed.org/series/EXINUS)
 
 ## Status
-Exploratory research project; not peer-reviewed. Analysis developed with AI-assisted coding. Author's report and original analysis files are pending upload.
+Exploratory research project; not peer-reviewed.
